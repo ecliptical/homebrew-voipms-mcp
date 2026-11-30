@@ -1,28 +1,28 @@
 class VoipmsMcp < Formula
   desc "Local MCP server for VoIP.ms that keeps your API credentials on this machine"
   homepage "https://voipms-mcp.ecliptical.io"
-  version "0.21.0"
+  version "0.21.1"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.0/voipms-mcp-aarch64-apple-darwin.tar.gz"
-      sha256 "6910ef98a0b282315e225c83b2bb78b244a68cb153d92baa41d68647bf34f482"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.1/voipms-mcp-aarch64-apple-darwin.tar.gz"
+      sha256 "d30f6536e7f21c94ee806b5f5974f271200d42b18bc0a0dfb004b5e60371b7ef"
     end
     on_intel do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.0/voipms-mcp-x86_64-apple-darwin.tar.gz"
-      sha256 "d6f59179776b78db330b30de97b8693ef3395a7777652897f8a3bd9d9781f2e5"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.1/voipms-mcp-x86_64-apple-darwin.tar.gz"
+      sha256 "209843cf2ea6cc78c693a0e965edf37cb71aafefbaa17bf5f741cf566a46b01d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.0/voipms-mcp-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ee208ab8a36e7ab06339fc7f823abba38730ec853fc348ca685a24376cf06c65"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.1/voipms-mcp-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "fc56b22fbd0fe9890f4fca682f5ffca09d196b517f3ae802e1087d4692388d18"
     end
     on_arm do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.0/voipms-mcp-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9b44ac1a5e5cc7af5e57e70f53694d0dae00ea4d141357b94472da1a2d5d15a4"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.1/voipms-mcp-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "ab79c36b279f6c5fdac04ec58a0d1652f6ae9752f7f69ea8014763ab3d4d561e"
     end
   end
 
