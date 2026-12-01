@@ -1,28 +1,28 @@
 class VoipmsMcp < Formula
   desc "Local MCP server for VoIP.ms that keeps your API credentials on this machine"
   homepage "https://voipms-mcp.ecliptical.io"
-  version "0.21.1"
+  version "0.21.2"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.1/voipms-mcp-aarch64-apple-darwin.tar.gz"
-      sha256 "d30f6536e7f21c94ee806b5f5974f271200d42b18bc0a0dfb004b5e60371b7ef"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.2/voipms-mcp-aarch64-apple-darwin.tar.gz"
+      sha256 "d22c95758ca1428d7fd34f598730143a9439391b950de4a824e7cd958a18cf60"
     end
     on_intel do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.1/voipms-mcp-x86_64-apple-darwin.tar.gz"
-      sha256 "209843cf2ea6cc78c693a0e965edf37cb71aafefbaa17bf5f741cf566a46b01d"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.2/voipms-mcp-x86_64-apple-darwin.tar.gz"
+      sha256 "133fff5e5f06108d285028509ab3268772d40574431309c90c0ced6d7a1045dd"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.1/voipms-mcp-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "fc56b22fbd0fe9890f4fca682f5ffca09d196b517f3ae802e1087d4692388d18"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.2/voipms-mcp-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f27c7f750ddb3bebfc6f7e1119e1dae200f6786925e0fbfd8930c9a00415cd98"
     end
     on_arm do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.1/voipms-mcp-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ab79c36b279f6c5fdac04ec58a0d1652f6ae9752f7f69ea8014763ab3d4d561e"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.2/voipms-mcp-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "22e42574dc3acc1ef6451522a5d715c40fdb82dd97510e72e6f4d3d114a516a3"
     end
   end
 
