@@ -1,28 +1,28 @@
 class VoipmsMcp < Formula
   desc "Local MCP server for VoIP.ms that keeps your API credentials on this machine"
   homepage "https://voipms-mcp.ecliptical.io"
-  version "0.21.2"
+  version "0.21.3"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.2/voipms-mcp-aarch64-apple-darwin.tar.gz"
-      sha256 "d22c95758ca1428d7fd34f598730143a9439391b950de4a824e7cd958a18cf60"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.3/voipms-mcp-aarch64-apple-darwin.tar.gz"
+      sha256 "31be06d43de3faeb326ee9361a94533c098ea4d2613f44fe3f0b334bf84e1eb8"
     end
     on_intel do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.2/voipms-mcp-x86_64-apple-darwin.tar.gz"
-      sha256 "133fff5e5f06108d285028509ab3268772d40574431309c90c0ced6d7a1045dd"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.3/voipms-mcp-x86_64-apple-darwin.tar.gz"
+      sha256 "28c88ac7229d40fba1c5f26b9d557088071a728bed1642916f0c169a09137532"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.2/voipms-mcp-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f27c7f750ddb3bebfc6f7e1119e1dae200f6786925e0fbfd8930c9a00415cd98"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.3/voipms-mcp-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "eb7dc1b5fbe3947ffcae7a96dd29138ad69b0853f407ce725fbfc338d37af135"
     end
     on_arm do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.2/voipms-mcp-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "22e42574dc3acc1ef6451522a5d715c40fdb82dd97510e72e6f4d3d114a516a3"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.3/voipms-mcp-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "5f30bb7c21db75c279d00a75272147d92f9bd05b0fcd535917f0e04da104ca28"
     end
   end
 
