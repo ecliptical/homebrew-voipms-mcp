@@ -1,28 +1,28 @@
 class VoipmsMcp < Formula
   desc "Local MCP server for VoIP.ms that keeps your API credentials on this machine"
   homepage "https://voipms-mcp.ecliptical.io"
-  version "0.21.6"
+  version "0.21.7"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.6/voipms-mcp-aarch64-apple-darwin.tar.gz"
-      sha256 "2630d85b3e90fee6106c1979512fc59a5680bf79afe02ab074dfe67f61a076e1"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.7/voipms-mcp-aarch64-apple-darwin.tar.gz"
+      sha256 "e86fa2385baec070cd1ce138f8b7269fe78c88e3c118ea12f3b0c25b3d260658"
     end
     on_intel do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.6/voipms-mcp-x86_64-apple-darwin.tar.gz"
-      sha256 "0d66999b179c8ae1226dede594710be7cf9ff68930c5bda77b1906e929d529cd"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.7/voipms-mcp-x86_64-apple-darwin.tar.gz"
+      sha256 "2d86fe783c31de420631d57bcf052382bd1e8155b97fb39a4124f8d1125b9f88"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.6/voipms-mcp-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a8e4bcd654a62403fb896a5bbb6aa572df2bc94683feddf08604d1e67a6c14c9"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.7/voipms-mcp-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f87d94241c056106f05fffeb859ae582dfe0249016861a0ef02bc441b430c9d8"
     end
     on_arm do
-      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.6/voipms-mcp-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f81d251cdffcfdac9e8795a90bd6b685c01d1b9704ba46235b9039f30753301e"
+      url "https://github.com/ecliptical/homebrew-voipms-mcp/releases/download/v0.21.7/voipms-mcp-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "deed6d48ea05780269794d06a46e9ae73bc77e639db97ba99918ebe1ef993d9f"
     end
   end
 
